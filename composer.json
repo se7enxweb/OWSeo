@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/owseo",
+    "description": "Provides Search Engine Optimisation datatype for eZ Publish Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/OWSeo",
+    "authors": [
+        {
+            "name": "Open-Wide",
+            "homepage": "https://github.com/Open-Wide",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/OWSeo/issues",
+        "source": "https://github.com/se7enxweb/OWSeo"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "community" },
+        "installer-name": "OWSeo",
+        "exponential-extension-name": "OWSeo",
+        "ezpublish-legacy-extension-name": "OWSeo"
+    }
+}
